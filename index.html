@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0d9488" />
+    <meta name="description" content="LifePath – Personal Growth, Habit Formation & Psychological Wellbeing. Fully offline bilingual English & Amharic PWA by Dr. Yohanis Ewunetu." />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="LifePath" />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <title>LifePath – Personal Growth &amp; Wellbeing</title>
+    <style>
+      @font-face {
+        font-family: 'Noto Sans Ethiopic';
+        src: url('./NotoSansEthiopic-Regular.ttf') format('truetype');
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: 'Noto Sans Ethiopic';
+        src: url('./NotoSansEthiopic-Bold.ttf') format('truetype');
+        font-weight: 700;
+        font-style: normal;
+        font-display: swap;
+      }
+    </style>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app-root">
+      <div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:1.5rem;font-family:sans-serif;color:#142228;text-align:center;">
+        <div>
+          <div style="width:48px;height:48px;margin:0 auto 12px;border-radius:14px;background:#0d9488;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;">LP</div>
+          <div style="font-weight:700;font-size:1.1rem;">LifePath</div>
+          <div style="color:#485e68;font-size:0.9rem;margin-top:4px;">Loading… / በመጫን ላይ…</div>
+        </div>
+      </div>
+    </div>
+    <div id="modal-root"></div>
+    <div id="toast-root" aria-live="polite"></div>
+    <div id="print-report-root" class="print-only" aria-hidden="true"></div>
+    <noscript>
+      <div style="padding:1.5rem;text-align:center;font-family:sans-serif;">
+        Please enable JavaScript to use LifePath. / ላይፍፓዝን ለመጠቀም እባክዎ ጃቫስክሪፕትን ያብሩ።
+      </div>
+    </noscript>
+
+    <script src="./db.js"></script>
+    <script src="./locales-en.js"></script>
+    <script src="./locales-am.js"></script>
+    <script src="./charts.js"></script>
+    <script src="./modules-core.js"></script>
+    <script src="./modules-wellbeing.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

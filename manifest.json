@@ -1,0 +1,33 @@
+{
+  "name": "LifePath – Personal Growth & Wellbeing",
+  "short_name": "LifePath",
+  "description": "Offline-first personal growth, habit formation, and evidence-informed psychological wellbeing companion in English and Amharic.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5f7f9",
+  "theme_color": "#0d9488",
+  "lang": "en",
+  "categories": ["lifestyle", "health", "education", "productivity"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
